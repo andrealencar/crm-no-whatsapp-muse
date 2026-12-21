@@ -1,6 +1,6 @@
 # CRM no WhatsApp — criado com o Muse
 
-Um CRM kanban simples e completo, criado conversando com o **Meta Muse pelo WhatsApp** e aberto como painel no app do Muse. Este repositório é o material do aluno do tutorial **“O Muse criou um CRM dentro do WhatsApp”**: tem o prompt para recriar o mesmo app no seu Muse e o código React completo para rodar localmente.
+Um CRM kanban simples e completo, criado conversando com o **Meta Muse pelo WhatsApp** e aberto como painel no app do Muse. Este repositório é o material do aluno do tutorial **“Meta Muse Criou um CRM no WhatsApp com Kanban”**: tem o prompt para recriar o mesmo app no seu Muse e o código React completo para rodar localmente.
 
 > Honestidade primeiro: o CRM é **comandado pelo WhatsApp** (você pede, o Muse atualiza) e **abre em um painel do Muse** no celular ou no computador. Ele não roda como um app nativo dentro da conversa do WhatsApp.
 
