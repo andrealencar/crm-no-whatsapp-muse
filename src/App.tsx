@@ -232,6 +232,7 @@ export default function App() {
                       className={`card${drag?.active && drag.cardId === card.id ? ' dragging' : ''}`}
                       onPointerDown={e => onCardPointerDown(e, card)}
                       onClick={() => { if (!suppressClick.current) setDetailCardId(card.id); }}>
+                      <p className="card-date">{new Date(card.createdAt).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</p>
                       <h3>{card.title}</h3>
                       {card.contact && <p className="meta">{card.contact}</p>}
                       <p className="meta">{card.owner}{card.value != null && <> · <span className="value">{money(card.value)}</span></>}</p>
