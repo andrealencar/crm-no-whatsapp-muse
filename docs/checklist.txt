@@ -47,7 +47,9 @@ TELA MAIOR
 [ ] A nova ordem continua depois de recarregar
 [ ] Clique simples abre Detalhes; checkboxes funcionam
 
-WHATSAPP
+WHATSAPP E APP DO MUSE
+[ ] No WhatsApp, o CRM abre em conversa com o Muse → perfil/menu do Muse → Espaços → CRM no WhatsApp
+[ ] No app do Muse, o CRM abre em ícone do Muse → Espaços → CRM no WhatsApp
 [ ] "O que vence hoje no CRM?" responde certo
 [ ] Criar card, tarefa e mover de etapa por comando funcionam
 [ ] Criar label e pipeline por comando funcionam

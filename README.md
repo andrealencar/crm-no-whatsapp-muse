@@ -1,8 +1,8 @@
 # CRM no WhatsApp — criado com o Muse
 
-Um CRM kanban simples e completo, criado conversando com o **Meta Muse pelo WhatsApp** e aberto como painel no app do Muse. Este repositório é o material do aluno do tutorial **“Meta Muse Criou um CRM no WhatsApp com Kanban”**: tem o prompt para recriar o mesmo app no seu Muse e o código React completo para rodar localmente.
+Um CRM kanban simples e completo, criado conversando com o **Meta Muse pelo WhatsApp** e aberto em **Espaços**, tanto no app do WhatsApp quanto no app do Muse. Este repositório é o material do aluno do tutorial **“Meta Muse Criou um CRM no WhatsApp com Kanban”**: tem o prompt para recriar o mesmo app no seu Muse e o código React completo para rodar localmente.
 
-> Honestidade primeiro: o CRM é **comandado pelo WhatsApp** (você pede, o Muse atualiza) e **abre em um painel do Muse** no celular ou no computador. Ele não roda como um app nativo dentro da conversa do WhatsApp.
+> Como funciona: você **instala e comanda pelo WhatsApp** (pede, o Muse atualiza) e **abre o Kanban em Espaços nos dois apps**. No WhatsApp: conversa com o Muse → perfil/menu do Muse → **Espaços → CRM no WhatsApp**. No app do Muse: ícone do Muse → **Espaços → CRM no WhatsApp**.
 
 ## O que o CRM faz
 
@@ -21,7 +21,7 @@ Os cards que vêm de exemplo são **100% fictícios** e marcados com a label `ex
 
 1. Abra o arquivo [`prompt-aluno.txt`](prompt-aluno.txt).
 2. Copie o prompt inteiro e cole na sua conversa com o Muse no WhatsApp. O prompt manda o Muse **ler o código-fonte deste repositório arquivo por arquivo** e recriar exatamente esse app, em vez de criar a partir de instruções resumidas.
-3. Quando o painel ficar pronto, teste com os comandos do fim do arquivo (também em [`docs/comandos-whatsapp.txt`](docs/comandos-whatsapp.txt)).
+3. Quando o CRM ficar pronto, abra em **Espaços** no WhatsApp e no app do Muse e teste com os comandos do fim do arquivo (também em [`docs/comandos-whatsapp.txt`](docs/comandos-whatsapp.txt)).
 4. Confira item a item com [`docs/checklist.txt`](docs/checklist.txt). Se algo sair diferente, use os prompts prontos de [`docs/correcoes.txt`](docs/correcoes.txt).
 
 Passo a passo detalhado: [`docs/como-recriar.md`](docs/como-recriar.md).
@@ -70,7 +70,7 @@ npm run preview
 
 ## Limitações honestas da versão local
 
-- **Persistência:** no espaço do Muse, os dados ficam no banco do painel e o Muse opera o CRM pelos seus comandos no WhatsApp. Nesta versão local, os dados ficam no `localStorage` do navegador — servem para estudar, testar e adaptar, mas não sincronizam entre aparelhos nem recebem comandos do WhatsApp.
+- **Persistência:** no espaço do Muse, os dados ficam no banco do espaço e o Muse opera o CRM pelos seus comandos no WhatsApp, com o Kanban acessível em Espaços no WhatsApp e no app do Muse. Nesta versão local, os dados ficam no `localStorage` do navegador — servem para estudar, testar e adaptar, mas não sincronizam entre aparelhos nem recebem comandos do WhatsApp.
 - **Comandos do WhatsApp** dependem das ações que o espaço do Muse expõe; a lista equivalente está em [`docs/modelo-de-dados.md`](docs/modelo-de-dados.md) para quem for recriar ou adaptar.
 - Não há login, usuários múltiplos nem integração com Chatwoot ou outro sistema — de propósito, para o tutorial ser simples para iniciantes.
 

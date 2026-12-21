@@ -22,11 +22,12 @@ Regras para recriar:
 - Leia cada arquivo inteiro antes de construir. Se algum link não abrir ou vier cortado, pare e me diga exatamente qual arquivo não conseguiu ler. Não invente o conteúdo que faltou e não substitua o código por instruções resumidas.
 - Reproduza o mesmo app do código: mesmos textos da tela, mesmas pipelines e etapas iniciais, mesmos cards fictícios de exemplo, mesmos componentes, mesmo visual, mesmos estilos e mesmo comportamento no celular e em tela grande.
 - Não simplifique, não remova funções e não acrescente telas ou recursos que não estejam no código.
-- Faça só as adaptações necessárias para rodar como painel do Muse: troque a persistência local do navegador pelo banco local do painel e exponha as ações descritas em docs/modelo-de-dados.md para você operar o CRM pelos meus comandos aqui no WhatsApp.
+- Nomeie o espaço criado como "CRM no WhatsApp", para eu encontrá-lo em Espaços no WhatsApp e no app do Muse.
+- Faça só as adaptações necessárias para rodar como espaço do Muse, acessível em Espaços no WhatsApp e no app do Muse: troque a persistência local do navegador pelo banco local do espaço e exponha as ações descritas em docs/modelo-de-dados.md para você operar o CRM pelos meus comandos aqui no WhatsApp.
 - Mantenha os dados de exemplo fictícios do seed.ts, marcados como exemplo e fáceis de apagar. Não conecte no Chatwoot nem em outro sistema.
 - Antes de me mostrar pronto, confira o resultado item por item contra docs/checklist.txt e corrija qualquer diferença em relação ao código.
 
-Quando terminar, me mostre o painel e confirme como eu comando pelo WhatsApp.
+Quando terminar, me mostre o CRM pronto e confirme como eu abro em Espaços no WhatsApp e no app do Muse e como comando pelo WhatsApp.
 
 ---
 

@@ -1,6 +1,6 @@
 # Como recriar o CRM no seu Muse, pelo WhatsApp
 
-Você não precisa programar. O CRM é criado conversando com o Muse e fica salvo em um painel do Muse, que você abre no celular ou no computador. Pelo WhatsApp você comanda: criar card, mover de etapa, criar tarefa, perguntar o que vence hoje.
+Você não precisa programar. O CRM é criado conversando com o Muse pelo WhatsApp e fica salvo em um espaço do Muse, que você abre em **Espaços** tanto no app do WhatsApp quanto no app do Muse. Pelo WhatsApp você também comanda: criar card, mover de etapa, criar tarefa, perguntar o que vence hoje.
 
 ## Antes de começar
 
@@ -10,14 +10,19 @@ Você não precisa programar. O CRM é criado conversando com o Muse e fica salv
 ## Passo 1 — Cole o prompt
 
 1. Abra o arquivo [`../prompt-aluno.txt`](../prompt-aluno.txt).
-2. Copie o prompt inteiro (da linha “Quero que você recrie exatamente o CRM…” até “…como eu comando pelo WhatsApp.”).
+2. Copie o prompt inteiro (da linha “Quero que você recrie exatamente o CRM…” até “…como comando pelo WhatsApp.”).
 3. Cole na conversa com o Muse no WhatsApp e envie.
 
-O prompt não descreve o app por instruções: ele manda o Muse **ler o código-fonte deste repositório arquivo por arquivo** (HTML, React, estilos, modelo de dados e seed) e recriar exatamente esse código como painel do Muse, adaptando só a persistência e as ações de comando pelo WhatsApp. Se algum arquivo não abrir, o prompt manda parar e avisar qual faltou, em vez de inventar.
+O prompt não descreve o app por instruções: ele manda o Muse **ler o código-fonte deste repositório arquivo por arquivo** (HTML, React, estilos, modelo de dados e seed) e recriar exatamente esse código como espaço do Muse, adaptando só a persistência e as ações de comando pelo WhatsApp. Se algum arquivo não abrir, o prompt manda parar e avisar qual faltou, em vez de inventar.
 
-## Passo 2 — Abra o painel
+## Passo 2 — Abra nos dois apps
 
-Quando o Muse terminar, ele mostra o painel do CRM. Abra e confira:
+Quando o Muse terminar, abra o CRM nos dois caminhos e confira se é o mesmo Kanban:
+
+- **No WhatsApp:** conversa com o Muse → perfil/menu do Muse → **Espaços → CRM no WhatsApp**.
+- **No app do Muse:** ícone do Muse → **Espaços → CRM no WhatsApp**.
+
+Confira:
 
 - As pipelines **Pipeline Padrão** e **Vendas** existem.
 - Os cards de exemplo estão marcados com a label `exemplo`.
@@ -46,7 +51,7 @@ Passe o [`checklist.txt`](checklist.txt). Se algum item sair diferente do vídeo
 
 ## Passo 6 — Comece a usar
 
-Apague os cards de exemplo, crie suas pipelines (ex.: Vendas, Suporte, Conteúdo) e passe a comandar pelo WhatsApp no dia a dia: “cria um card…”, “move…”, “o que está atrasado?”.
+Apague os cards de exemplo, crie suas pipelines (ex.: Vendas, Suporte, Conteúdo), comande pelo WhatsApp no dia a dia (“cria um card…”, “move…”, “o que está atrasado?”) e abra o Kanban em Espaços no WhatsApp ou no app do Muse.
 
 ## Quer rodar o código?
 
