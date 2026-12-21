@@ -68,9 +68,19 @@ npm run preview
     └── seed.ts               # dados fictícios de exemplo
 ```
 
+## Como os dados são salvos
+
+São três situações diferentes:
+
+- **CRM original em Espaços:** os dados ficam no banco do espaço do Muse. É esse CRM que você abre no WhatsApp e no app do Muse e comanda pela conversa no WhatsApp. Ele não usa o `localStorage` do navegador.
+- **Link público de compartilhamento:** ao usar **Compartilhar**, o Muse publica uma cópia do CRM com banco de dados próprio. A cópia começa com as pipelines, etapas, cards, labels e tarefas que existiam no momento do compartilhamento — por isso elas aparecem mesmo em uma janela anônima, sem login. Depois disso, os dados se separam: mudanças no CRM original não aparecem na cópia pública, mudanças na cópia pública não voltam para o original e os dados nunca sincronizam entre os dois. Atualizações de código da cópia só entram quando você sincroniza manualmente.
+- **Código deste repositório rodando localmente:** com `npm run dev`, os dados ficam no `localStorage` do navegador. Essa versão serve para estudar, testar e adaptar, mas não sincroniza entre aparelhos nem recebe comandos do WhatsApp.
+
+> Antes de divulgar um link público, revise o que estava no CRM quando ele foi compartilhado. Qualquer pessoa com o link pode ver aquela cópia dos dados. Não compartilhe uma cópia feita a partir de um CRM com dados reais de clientes.
+
 ## Limitações honestas da versão local
 
-- **Persistência:** no espaço do Muse, os dados ficam no banco do espaço e o Muse opera o CRM pelos seus comandos no WhatsApp, com o Kanban acessível em Espaços no WhatsApp e no app do Muse. Nesta versão local, os dados ficam no `localStorage` do navegador — servem para estudar, testar e adaptar, mas não sincronizam entre aparelhos nem recebem comandos do WhatsApp.
+- **Persistência local:** nesta versão, os dados ficam no `localStorage` do navegador, como explicado acima.
 - **Comandos do WhatsApp** dependem das ações que o espaço do Muse expõe; a lista equivalente está em [`docs/modelo-de-dados.md`](docs/modelo-de-dados.md) para quem for recriar ou adaptar.
 - Não há login, usuários múltiplos nem integração com Chatwoot ou outro sistema — de propósito, para o tutorial ser simples para iniciantes.
 
