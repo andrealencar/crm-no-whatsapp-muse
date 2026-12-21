@@ -2,29 +2,29 @@ PROMPT DO ALUNO — O MUSE CRIOU UM CRM DENTRO DO WHATSAPP
 
 Copie e cole no seu Muse, pelo WhatsApp:
 
-Crie um CRM para mim, comandado por esta conversa do WhatsApp e salvo em um painel do Muse que eu abro no celular.
+Quero que você recrie exatamente o CRM deste repositório público do GitHub:
+https://github.com/andrealencar/crm-no-whatsapp-muse
 
-Requisitos:
-- Várias pipelines configuráveis. Comece com "Pipeline Padrão" e "Vendas".
-- Etapas editáveis em cada pipeline: criar, renomear, excluir e reordenar.
-- Cards com contato, responsável, valor, labels, notas, histórico e tarefas dentro do card.
-- Tarefas com prazo e progresso, por exemplo 3/5 concluídas.
-- Busca e botão sutil de Nova demanda.
-- No celular, barra superior compacta. A área retrátil de cima guarda só busca, filtros e cards de totais, e começa fechada por padrão em qualquer tamanho de tela. Só a seta para cima/baixo abre e fecha essa área, sem botão de ajustes duplicado; se houver filtro ativo, o indicador fica na seta. A engrenagem de Configurações continua separada.
-- As colunas do kanban, com os cards, ficam fora da área retrátil e sempre visíveis. Todas as etapas da pipeline selecionada aparecem como colunas, inclusive as vazias, mesmo com busca ou filtro ativo.
-- Em telas grandes, o sistema ocupa a janela inteira, sem teto de largura nem vazio sobrando: as colunas dividem toda a largura disponível, esticam até o fim da janela e os cards rolam dentro de cada coluna.
-- Ao trocar de pipeline, limpe busca e filtros. Ao reabrir, volte para a última pipeline usada.
-- No celular, cada card tem botão Mover. Em telas maiores, sem botão Mover: o card se move arrastando pelo corpo dele e soltando em outra coluna, inclusive vazia, com a coluna de destino destacada.
-- Em telas maiores, arrastar o card para cima ou para baixo dentro da própria coluna reordena a sequência e redefine a prioridade. Mostre uma linha de inserção indicando exatamente entre quais cards ele vai cair, grave a nova ordem ao soltar e respeite também a posição específica ao soltar em outra coluna: topo, meio, fim ou coluna vazia. Cards novos, o botão Mover do celular e os comandos pelo WhatsApp entram no fim da coluna de destino.
-- No celular, o formulário de criar demanda precisa caber inteiro na largura da tela, sem corte à direita, com scroll vertical próprio sem rolar o quadro atrás. Os botões Criar demanda e Cancelar ficam fixos no rodapé do formulário, sempre visíveis e acessíveis acima da faixa inferior de aviso do app. A linha de nova label e as cores cabem inteiras, sem corte. A mesma contenção vale para Detalhes e Configurações.
-- Não mostre na tela nenhuma barra de comandos do WhatsApp.
-- Visual escuro moderno e compacto: fontes menores, controles, labels e inputs atuais, fundo bem escuro com contraste claro em relação às colunas e aos cards.
-- A fileira de chips de etapas só aparece no mobile. Ao rolar as colunas horizontalmente, o chip da etapa visível fica selecionado; tocar num chip leva direto àquela coluna.
-- Área de Configurações com CRUD de labels: criar, editar nome e cor, e excluir sem apagar os cards.
-- Configurações também para pipelines e etapas, mostrando sempre em qual pipeline a nova etapa será criada.
-- Comece com poucos cards de exemplo fictícios, marcados como exemplo e fáceis de apagar.
-- Não conecte no Chatwoot nem em outro sistema. Guarde os dados no banco local do painel.
-- Deixe você operar o CRM pelos meus comandos aqui no WhatsApp: criar card, mover de etapa, criar e concluir tarefa, adicionar nota e responder o que vence hoje ou está atrasado.
+Não crie o app a partir de uma descrição genérica e não redesenhe nada. Primeiro leia o código-fonte completo nos links abaixo, arquivo por arquivo, e use esse código como a fonte da verdade do que deve ser criado:
+
+1. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/package.json
+2. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/index.html
+3. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/src/main.tsx
+4. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/src/types.ts
+5. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/src/seed.ts
+6. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/src/crm.ts
+7. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/src/App.tsx
+8. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/src/styles.css
+9. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/modelo-de-dados.md
+10. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/checklist.txt
+
+Regras para recriar:
+- Leia cada arquivo inteiro antes de construir. Se algum link não abrir ou vier cortado, pare e me diga exatamente qual arquivo não conseguiu ler. Não invente o conteúdo que faltou e não substitua o código por instruções resumidas.
+- Reproduza o mesmo app do código: mesmos textos da tela, mesmas pipelines e etapas iniciais, mesmos cards fictícios de exemplo, mesmos componentes, mesmo visual, mesmos estilos e mesmo comportamento no celular e em tela grande.
+- Não simplifique, não remova funções e não acrescente telas ou recursos que não estejam no código.
+- Faça só as adaptações necessárias para rodar como painel do Muse: troque a persistência local do navegador pelo banco local do painel e exponha as ações descritas em docs/modelo-de-dados.md para você operar o CRM pelos meus comandos aqui no WhatsApp.
+- Mantenha os dados de exemplo fictícios do seed.ts, marcados como exemplo e fáceis de apagar. Não conecte no Chatwoot nem em outro sistema.
+- Antes de me mostrar pronto, confira o resultado item por item contra docs/checklist.txt e corrija qualquer diferença em relação ao código.
 
 Quando terminar, me mostre o painel e confirme como eu comando pelo WhatsApp.
 

@@ -10,10 +10,10 @@ Você não precisa programar. O CRM é criado conversando com o Muse e fica salv
 ## Passo 1 — Cole o prompt
 
 1. Abra o arquivo [`../prompt-aluno.txt`](../prompt-aluno.txt).
-2. Copie o prompt inteiro (da linha “Crie um CRM para mim…” até “…como eu comando pelo WhatsApp.”).
+2. Copie o prompt inteiro (da linha “Quero que você recrie exatamente o CRM…” até “…como eu comando pelo WhatsApp.”).
 3. Cole na conversa com o Muse no WhatsApp e envie.
 
-O prompt já traz todas as correções que fizemos durante a gravação do tutorial: menu retrátil fechado por padrão, colunas vazias sempre visíveis, arrastar para reordenar prioridade, formulário no celular com scroll e botão acessível, e nada de barra de comandos na tela.
+O prompt não descreve o app por instruções: ele manda o Muse **ler o código-fonte deste repositório arquivo por arquivo** (HTML, React, estilos, modelo de dados e seed) e recriar exatamente esse código como painel do Muse, adaptando só a persistência e as ações de comando pelo WhatsApp. Se algum arquivo não abrir, o prompt manda parar e avisar qual faltou, em vez de inventar.
 
 ## Passo 2 — Abra o painel
 

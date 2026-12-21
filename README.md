@@ -20,7 +20,7 @@ Os cards que vêm de exemplo são **100% fictícios** e marcados com a label `ex
 ## Caminho 1 — Recriar no Muse pelo WhatsApp (recomendado para o aluno)
 
 1. Abra o arquivo [`prompt-aluno.txt`](prompt-aluno.txt).
-2. Copie o prompt inteiro e cole na sua conversa com o Muse no WhatsApp.
+2. Copie o prompt inteiro e cole na sua conversa com o Muse no WhatsApp. O prompt manda o Muse **ler o código-fonte deste repositório arquivo por arquivo** e recriar exatamente esse app, em vez de criar a partir de instruções resumidas.
 3. Quando o painel ficar pronto, teste com os comandos do fim do arquivo (também em [`docs/comandos-whatsapp.txt`](docs/comandos-whatsapp.txt)).
 4. Confira item a item com [`docs/checklist.txt`](docs/checklist.txt). Se algo sair diferente, use os prompts prontos de [`docs/correcoes.txt`](docs/correcoes.txt).
 
