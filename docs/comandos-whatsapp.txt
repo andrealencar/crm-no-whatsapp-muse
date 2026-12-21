@@ -1,0 +1,30 @@
+COMANDOS PARA COMANDAR O CRM PELO WHATSAPP
+
+Envie um de cada vez, na conversa com o Muse.
+
+TESTAR DEPOIS DE CRIAR:
+
+1. O que vence hoje no CRM?
+2. Cria um card chamado Teste em Vendas
+3. Adiciona no card Teste a tarefa ligar amanhã
+4. Move o card Teste para a próxima etapa
+5. Cria uma label chamada urgente, na cor vermelha
+6. Cria uma pipeline chamada Suporte, com as etapas Novo, Em andamento e Concluído, e me mostra as três colunas
+
+USAR NO DIA A DIA:
+
+- Cria um card chamado [nome] na pipeline Vendas, etapa Novo lead, contato [nome], valor [valor]
+- Move o card [nome] para [etapa]
+- Adiciona no card [nome] a tarefa [tarefa] para [data]
+- Conclui a tarefa [tarefa] do card [nome]
+- Reabre a tarefa [tarefa] do card [nome]
+- Adiciona uma nota no card [nome]: [texto da nota]
+- O que vence hoje no CRM?
+- O que está atrasado no CRM?
+- Me mostra os cards da pipeline Vendas
+- Procura no CRM o card [nome]
+- Cria uma etapa chamada [nome] na pipeline [pipeline]
+- Renomeia a label [nome] para [novo nome]
+- Exclui o card [nome]
+
+DICA: fale do seu jeito. O Muse entende a intenção; os exemplos acima são só um ponto de partida.

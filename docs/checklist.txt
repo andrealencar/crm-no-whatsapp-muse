@@ -1,0 +1,53 @@
+CHECKLIST DE CONFERÊNCIA DO CRM
+
+PIPELINES E ETAPAS
+[ ] Existem as pipelines Pipeline Padrão e Vendas
+[ ] Dá para criar, renomear e excluir pipeline
+[ ] Dá para criar, renomear, excluir e reordenar etapas
+[ ] Todas as etapas aparecem como colunas, inclusive vazias
+[ ] Trocar de pipeline limpa busca e filtros
+[ ] Reabrir volta para a última pipeline usada
+[ ] Configurações mostra em qual pipeline a nova etapa será criada
+
+CARDS
+[ ] Card tem título, contato, responsável, valor, labels, notas e histórico
+[ ] Dá para criar, editar e excluir card
+[ ] Busca encontra card por título, contato ou responsável
+[ ] Filtros por responsável e por label funcionam
+[ ] Totais aparecem na área retrátil (cards, valor, vencem hoje, atrasadas)
+
+LABELS
+[ ] Configurações tem CRUD de labels (criar, editar nome/cor, excluir)
+[ ] Excluir label pede confirmação e não apaga nenhum card
+[ ] Não aceita label vazia nem duplicada
+[ ] Dá para criar label direto no formulário de nova demanda
+
+TAREFAS
+[ ] Tarefas ficam dentro do card, com prazo e progresso (ex.: 2/5)
+[ ] Dá para criar, concluir, reabrir e excluir tarefa
+
+TOPO E LAYOUT
+[ ] Área retrátil guarda só busca, filtros e totais, e começa fechada
+[ ] Só a seta abre/fecha; indicador de filtro ativo fica na seta
+[ ] Engrenagem de Configurações separada; botão Nova demanda sutil
+[ ] Colunas fora da área retrátil, sempre visíveis
+[ ] Tela grande ocupa a janela inteira, sem vazio sobrando
+[ ] Não existe barra de comandos do WhatsApp na tela
+
+CELULAR
+[ ] Chips de etapas só aparecem no mobile e acompanham a rolagem
+[ ] Tocar num chip leva direto à coluna
+[ ] Botão Mover aparece só no celular e move o card
+[ ] Formulário de nova demanda cabe na largura, sem corte à direita
+[ ] Formulário rola na vertical e Criar demanda fica fixo e clicável
+
+TELA MAIOR
+[ ] Arrastar pelo corpo do card move entre colunas, inclusive vazia
+[ ] Arrastar para cima/baixo reordena a prioridade com linha de inserção
+[ ] A nova ordem continua depois de recarregar
+[ ] Clique simples abre Detalhes; checkboxes funcionam
+
+WHATSAPP
+[ ] "O que vence hoje no CRM?" responde certo
+[ ] Criar card, tarefa e mover de etapa por comando funcionam
+[ ] Criar label e pipeline por comando funcionam

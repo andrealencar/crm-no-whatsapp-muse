@@ -1,0 +1,28 @@
+PROMPTS DE CORREÇÃO — SE O SEU CRM SAIR DIFERENTE DO VÍDEO
+
+Copie o bloco do problema que você encontrou e cole na conversa com o Muse no WhatsApp.
+São as correções reais que fizemos durante a gravação do tutorial.
+
+1. AS COLUNAS QUE CRIEI NÃO APARECEM
+
+Criei uma nova pipeline, mas as colunas que criei não aparecem no CRM. Corrija: todas as etapas da pipeline selecionada devem aparecer como colunas, inclusive as vazias, mesmo com busca ou filtro ativo. Ao trocar de pipeline, limpe busca e filtros. Ao reabrir, volte para a última pipeline usada. Nas Configurações, mostre sempre em qual pipeline a nova etapa será criada, para a etapa não ir parar na pipeline errada.
+
+2. O ARRASTAR NÃO FUNCIONA
+
+O arrastar e soltar não funciona. Corrija: em telas maiores, o card deve ser arrastado pelo corpo inteiro dele, com o mouse, em qualquer largura de janela, com um fantasma seguindo o mouse e a coluna de destino destacada, inclusive coluna vazia. Clique simples continua abrindo os Detalhes, e checkboxes e botões continuam funcionando. O botão Mover fica só no celular.
+
+3. BOTÃO DE CRIAR DEMANDA INACESSÍVEL / FORMULÁRIO CORTADO NO CELULAR
+
+No celular, o botão para criar a demanda fica inacessível e o formulário sai cortado à direita. Corrija: o formulário de criar demanda precisa caber inteiro na largura da tela, sem corte, com scroll vertical próprio sem rolar o quadro atrás. Os botões Criar demanda e Cancelar ficam fixos no rodapé do formulário, sempre visíveis e clicáveis acima da faixa inferior de aviso do app. A linha de nova label e as cores cabem inteiras, sem corte. A mesma contenção vale para Detalhes e Configurações, e os campos no celular usam fonte de 16px para o iPhone não dar zoom ao focar.
+
+4. O MENU SUPERIOR OCUPA MUITA TELA
+
+A parte de cima ocupa muito espaço, principalmente em telas pequenas. Corrija: crie uma área retrátil única no topo guardando só busca, filtros e cards de totais, fechada por padrão em qualquer tamanho de tela. Só a seta para cima/baixo abre e fecha essa área, sem botão de ajustes duplicado; se houver filtro ativo, o indicador fica na seta. A engrenagem de Configurações continua separada, o botão Nova demanda fica sutil, e as colunas do kanban ficam fora da área retrátil, sempre visíveis.
+
+5. NÃO CONSIGO ORDENAR A PRIORIDADE DENTRO DA COLUNA
+
+O arrastar e soltar funciona, mas falta conseguir ordenar a sequência dos cards dentro da coluna para redefinir a prioridade, para cima ou para baixo. Corrija: ao arrastar dentro da coluna, mostre uma linha de inserção indicando exatamente entre quais cards ele vai cair, grave a nova ordem ao soltar e mantenha depois de recarregar. Ao soltar em outra coluna, respeite a posição específica: topo, meio, fim ou coluna vazia. Cards novos, o botão Mover do celular e os comandos pelo WhatsApp entram no fim da coluna de destino.
+
+6. EM TELA GRANDE O SISTEMA NÃO OCUPA A JANELA INTEIRA
+
+Em telas grandes o sistema não ocupa a tela inteira e sobra um vazio enorme. Corrija: remova qualquer teto de largura; barra superior, área retrátil e quadro ocupam a largura útil inteira, as colunas dividem igualmente a largura disponível e esticam até o fim da janela, com os cards rolando dentro de cada coluna. Rolagem horizontal só quando as colunas não couberem na largura mínima legível.
