@@ -58,7 +58,8 @@ npm run preview
 │   ├── checklist.txt         # conferência final
 │   ├── modelo-de-dados.md    # entidades e ações que o Muse expõe
 │   ├── icones.md             # ícones exatos usados na tela (sem biblioteca, sem emoji)
-│   ├── icones/               # SVG do ícone do responsável
+│   ├── icones/               # SVG de cada ícone usado na tela
+│   ├── controles.md          # seletores e inputs exatos (fundo, borda, altura, seta)
 │   └── referencias/          # 10 imagens de referência do layout (tela grande e celular) para conferir o visual
 ├── index.html
 ├── package.json
