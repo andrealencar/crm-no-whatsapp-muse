@@ -18,6 +18,7 @@ Não crie o app a partir de uma descrição genérica e não redesenhe nada. Pri
 9. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/modelo-de-dados.md
 10. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/checklist.txt
 11. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/icones.md
+12. https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/controles.md
 
 Imagens de referência do layout (abra cada uma e confira o visual da tela criada contra elas):
 1. Quadro Kanban com a área retrátil fechada: https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/01-quadro-kanban-area-fechada.svg
@@ -37,7 +38,8 @@ Regras para recriar:
 - Leia cada arquivo inteiro antes de construir. Se algum link não abrir ou vier cortado, pare e me diga exatamente qual arquivo não conseguiu ler. Não invente o conteúdo que faltou e não substitua o código por instruções resumidas.
 - Reproduza o mesmo app do código: mesmos textos da tela, mesmas pipelines e etapas iniciais, mesmos cards fictícios de exemplo, mesmos componentes, mesmo visual, mesmos estilos e mesmo comportamento no celular e em tela grande.
 - Não simplifique, não remova funções e não acrescente telas ou recursos que não estejam no código.
-- Use exatamente os ícones de docs/icones.md, nos mesmos lugares e com o mesmo código: nada de biblioteca de ícones, nada de emoji como ícone e nenhum ícone a mais ou a menos.
+- Use exatamente os ícones de docs/icones.md, desenhados em SVG inline e nos tamanhos exatos da tabela (ícone do topo com 18px em tela grande e 22px no celular; ícone pequeno é erro): nada de biblioteca de ícones, nada de emoji e nada de caractere de texto como ícone, e nenhum ícone a mais ou a menos.
+- Use exatamente os seletores e inputs de docs/controles.md, com o mesmo fundo, borda, raio, altura e seta desenhada: nada de estilo padrão do navegador ou da casca do Muse. Onde docs/icones.md e docs/controles.md conflitarem com src/styles.css ou src/App.tsx, valem os dois documentos e as imagens de referência.
 - Nomeie o espaço criado como "CRM no WhatsApp", para eu encontrá-lo em Espaços no WhatsApp e no app do Muse.
 - Faça só as adaptações necessárias para rodar como espaço do Muse, acessível em Espaços no WhatsApp e no app do Muse: troque a persistência local do navegador pelo banco local do espaço e exponha as ações descritas em docs/modelo-de-dados.md para você operar o CRM pelos meus comandos aqui no WhatsApp.
 - Mantenha os dados de exemplo fictícios do seed.ts, marcados como exemplo e fáceis de apagar. Não conecte no Chatwoot nem em outro sistema.
