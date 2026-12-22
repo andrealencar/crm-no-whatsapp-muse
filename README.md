@@ -57,7 +57,7 @@ npm run preview
 │   ├── correcoes.txt         # prompts prontos para corrigir desvios
 │   ├── checklist.txt         # conferência final
 │   ├── modelo-de-dados.md    # entidades e ações que o Muse expõe
-│   └── referencias/          # 5 imagens de referência do layout para conferir o visual
+│   └── referencias/          # 10 imagens de referência do layout (tela grande e celular) para conferir o visual
 ├── index.html
 ├── package.json
 └── src/

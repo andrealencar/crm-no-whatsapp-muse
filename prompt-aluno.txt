@@ -24,6 +24,11 @@ Imagens de referência do layout (abra cada uma e confira o visual da tela criad
 3. Formulário Nova demanda: https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/03-formulario-nova-demanda.svg
 4. Detalhes do card, aba Geral com tarefas e notas: https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/04-detalhes-card-geral-tarefas-notas.svg
 5. Detalhes do card, aba Histórico: https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/05-detalhes-card-historico.svg
+6. Celular, seletor de pipeline aberto (Pipeline Padrão, Vendas e Suporte): https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/06-celular-seletor-de-pipeline.svg
+7. Celular, coluna Backlog com chips de etapas e botões Mover e Detalhes no card: https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/07-celular-coluna-backlog-chips-mover.svg
+8. Celular, coluna Em andamento com chips de etapas e botões Mover e Detalhes no card: https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/08-celular-coluna-em-andamento.svg
+9. Celular, área retrátil aberta com busca, filtros, labels e totais: https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/09-celular-area-retratil-busca-filtros-totais.svg
+10. Celular, tela Mover para escolher a etapa de destino do card: https://raw.githubusercontent.com/andrealencar/crm-no-whatsapp-muse/main/docs/referencias/10-celular-mover-escolher-etapa.svg
 
 As imagens são referência visual do resultado esperado; o código continua sendo a fonte da verdade do comportamento, dos textos e dos dados.
 
@@ -35,7 +40,7 @@ Regras para recriar:
 - Faça só as adaptações necessárias para rodar como espaço do Muse, acessível em Espaços no WhatsApp e no app do Muse: troque a persistência local do navegador pelo banco local do espaço e exponha as ações descritas em docs/modelo-de-dados.md para você operar o CRM pelos meus comandos aqui no WhatsApp.
 - Mantenha os dados de exemplo fictícios do seed.ts, marcados como exemplo e fáceis de apagar. Não conecte no Chatwoot nem em outro sistema.
 - Antes de me mostrar pronto, confira o resultado item por item contra docs/checklist.txt e corrija qualquer diferença em relação ao código.
-- Antes de me mostrar pronto, confira também o visual tela por tela contra as 5 imagens de referência acima (topo, área retrátil fechada e aberta, colunas, card, formulário Nova demanda e Detalhes do card nas abas Geral e Histórico) e corrija qualquer diferença de layout, cor, espaçamento ou texto em relação a elas. Se alguma imagem não abrir, pare e me diga exatamente qual não conseguiu abrir.
+- Antes de me mostrar pronto, confira também o visual tela por tela contra as 10 imagens de referência acima (em tela grande: topo, área retrátil fechada e aberta, colunas, card, formulário Nova demanda e Detalhes do card nas abas Geral e Histórico; no celular: seletor de pipeline, colunas Backlog e Em andamento com chips de etapas e botões Mover e Detalhes, área retrátil aberta com busca, filtros e totais, e tela Mover para escolher a etapa de destino) e corrija qualquer diferença de layout, cor, espaçamento ou texto em relação a elas. Se alguma imagem não abrir, pare e me diga exatamente qual não conseguiu abrir.
 
 Quando terminar, me mostre o CRM pronto e confirme como eu abro em Espaços no WhatsApp e no app do Muse e como comando pelo WhatsApp.
 
