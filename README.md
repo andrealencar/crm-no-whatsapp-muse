@@ -56,7 +56,8 @@ npm run preview
 │   ├── comandos-whatsapp.txt # comandos de teste e de uso
 │   ├── correcoes.txt         # prompts prontos para corrigir desvios
 │   ├── checklist.txt         # conferência final
-│   └── modelo-de-dados.md    # entidades e ações que o Muse expõe
+│   ├── modelo-de-dados.md    # entidades e ações que o Muse expõe
+│   └── referencias/          # 5 imagens de referência do layout para conferir o visual
 ├── index.html
 ├── package.json
 └── src/
