@@ -1,43 +1,121 @@
 # Ícones exatos do CRM
 
-Use **somente** os ícones desta lista, exatamente como estão aqui. O CRM **não usa biblioteca de ícones** (nada de Lucide, Font Awesome, Material Icons etc.) e **não usa emoji** como ícone. São caracteres de texto e um único SVG inline, os mesmos do código em `src/App.tsx` e `src/styles.css`. Não troque por ícones parecidos, não acrescente ícone onde o código não tem e não remova nenhum.
+Use **somente** os ícones desta lista, desenhados em SVG inline, **nestes tamanhos**. Ícone pequeno é erro: confira o tamanho em pixels de cada um contra as imagens de referência antes de entregar. Não use biblioteca de ícones, não use emoji e não use caracteres de texto (`⚙`, `⌄`, `✕` etc.) no lugar dos desenhos. Não acrescente ícone onde a referência não tem e não remova nenhum.
 
-## Lista completa
+Regra geral de desenho: `viewBox="0 0 24 24"`, `fill="none"`, `stroke="currentColor"`, `stroke-width="2"`, `stroke-linecap="round"`, `stroke-linejoin="round"`, cor `#dbe7f8` nos botões do topo. Arquivos soltos de cada ícone em [`icones/`](icones/).
 
-| Ícone | Onde entra | Código exato |
+## Tamanhos (o ponto que mais desvia)
+
+| Onde | Botão | Ícone |
 |---|---|---|
-| `⚙` | Botão Configurações, no topo, ao lado do seletor de pipeline | Caractere `⚙` (U+2699) dentro de `<button className="btn-ghost" aria-label="Configurações" title="Configurações">⚙</button>` |
-| `⌄` | Seta da área retrátil fechada (abre busca, filtros e totais) | Caractere `⌄` (U+2304), botão `btn-ghost chevron`, `aria-label="Abrir filtros"` |
-| `⌃` | Seta da área retrátil aberta (fecha a área) | Caractere `⌃` (U+2303), mesmo botão, `aria-label="Fechar filtros"` |
-| Ponto vermelho | Indicador de filtro ativo, sobre a seta da área retrátil | `<span className="filter-dot" />` — círculo de 7×7px, `border-radius: 50%`, fundo `#ff6b5e`, posicionado no canto superior direito do botão da seta |
-| `+ Nova` | Botão de nova demanda no topo | Texto literal `+ Nova` no botão `btn-new` |
-| `+` | Botão de nova demanda no cabeçalho de cada coluna | Caractere `+` em `<button className="btn-ghost small" aria-label="Nova demanda em {etapa}">+</button>` |
-| Pessoa (SVG) | Ao lado do nome do responsável, no topo do card | SVG inline abaixo, 12×12px |
-| Ponto colorido | Dentro de cada chip de label no card, antes do nome da label | `<i style={{ background: corDaLabel }} />` — círculo de 7×7px, `border-radius: 50%`, na cor da label |
-| `✕` | Fechar modal (canto superior direito) e excluir tarefa na lista de tarefas do card | Caractere `✕` (U+2715) em botão `btn-ghost`, `aria-label="Fechar"` no modal |
-| `✓` | Cor selecionada nos seletores de cor de label (criação rápida, criar e editar label em Configurações) | Caractere `✓` (U+2713) dentro do botão `swatch` da cor escolhida; nas outras cores, vazio |
-| `↑` | Subir etapa em Configurações → Pipelines e etapas | Caractere `↑` (U+2191) em `<button className="btn-ghost small" aria-label="Subir etapa">↑</button>`, desabilitado na primeira etapa |
-| `↓` | Descer etapa em Configurações → Pipelines e etapas | Caractere `↓` (U+2193) em `<button className="btn-ghost small" aria-label="Descer etapa">↓</button>`, desabilitado na última etapa |
-| Checkbox nativo | Concluir/reabrir tarefa dentro do card | `<input type="checkbox">` padrão do navegador, sem ícone customizado |
-| Seta nativa do `select` | Seletor de pipeline no topo e filtros de responsável/label | Seta padrão do `<select>` do navegador, sem ícone customizado |
+| Topo, tela grande (atualizar, + Nova, engrenagem, seta da área retrátil) | 36×36px, raio 10px, fundo `#16233c`, borda `1px solid #2a4066` | **18×18px** |
+| Topo, celular (atualizar, +, engrenagem, seta) | 48×48px, raio 16px, fundo `#16233c`, borda `1px solid #2a4066` | **22×22px** |
+| `+` no cabeçalho da coluna | 28×28px, raio 8px, borda `1px solid #2a4066` (celular: 32×32px) | **16×16px** (celular: 18×18px) |
+| Fechar modal `×` | 32×32px, raio 9px, borda `1px solid #2a4066` | **16×16px** |
+| Lupa dentro da busca | — (dentro do campo, à esquerda) | **16×16px**, cor `#7e95b8` |
+| Pessoa ao lado do responsável no card | — | **14×14px** (celular: 16×16px), cor `#93a9c9` |
+| Pontinhos de arrastar no card (6 pontos, 2 colunas × 3) | — | **14×14px**, cor `#5f7699` |
+| Check da tarefa concluída | círculo de 18×18px coral `#ff6b5e` | **12×12px**, traço branco, largura 3 |
+| Seta dos selects (pipeline, responsável, etapa) | — (dentro do campo, à direita) | **16×16px**, cor `#9db2d0` |
+| Engrenagem no botão Configurações da área retrátil | botão com texto | **16×16px** |
+| Ponto colorido da etapa (cabeçalho da coluna e chip no celular) | — | círculo de **8px** na coluna, **10px** no chip |
+| Ponto colorido dentro do chip de label | — | círculo de **7px** na cor da label |
+| Ponto vermelho de filtro ativo sobre a seta | — | círculo de **7px**, fundo `#ff6b5e`, canto superior direito do botão |
+| Ícone do botão Detalhes no card (celular) | botão de texto em largura total | **16×16px** antes do texto |
 
-## SVG do responsável (único ícone desenhado)
+## Lista completa, com o desenho de cada um
 
-Arquivo solto: [`icones/icone-responsavel.svg`](icones/icone-responsavel.svg). No código ele entra inline, exatamente assim:
+### Atualizar (topo, primeiro botão depois do seletor de pipeline)
+Duas setas curvas formando um círculo. Arquivo: [`icones/icone-atualizar.svg`](icones/icone-atualizar.svg)
 
-```tsx
-<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" /></svg>
+```svg
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
 ```
 
-Ele fica dentro de `<span className="card-owner">`, antes do nome do responsável, com `gap: 4px`, cor `#93a9c9` e fonte de 11px (`.card-owner` em `src/styles.css`). A cor do traço vem de `currentColor`, ou seja, a mesma cor do texto do responsável.
+No celular, o mesmo desenho com `width="22" height="22"`.
 
-## Estilo dos botões de ícone
+### Mais (topo no celular e cabeçalho da coluna)
+Arquivo: [`icones/icone-mais.svg`](icones/icone-mais.svg)
 
-Todos os ícones de texto ficam em botões `btn-ghost`: fundo transparente, borda transparente de 1px, cor `#c7d5ea`, `border-radius: 9px`, `padding: 7px 10px`; no hover, fundo `#16233c`. A variante `small` usa `padding: 4px 8px` e fonte de 12px. Botão desabilitado fica com `opacity: .35`.
+```svg
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+```
+
+Na tela grande o botão do topo é `+ Nova` com texto; no celular é só o `+` desenhado, 22×22px.
+
+### Engrenagem (Configurações, no topo e na área retrátil)
+Arquivo: [`icones/icone-engrenagem.svg`](icones/icone-engrenagem.svg)
+
+```svg
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+```
+
+Engrenagem desenhada, com círculo central e dentes. Nunca o caractere `⚙`.
+
+### Seta da área retrátil (abre/fecha busca, filtros e totais)
+Arquivo: [`icones/icone-seta.svg`](icones/icone-seta.svg)
+
+```svg
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+```
+
+Fechada: seta para baixo. Aberta: o mesmo desenho girado 180° (seta para cima). Com filtro ativo, ponto vermelho de 7px no canto superior direito do botão.
+
+### Seta dos selects
+Mesmo desenho da seta acima, 16×16px, cor `#9db2d0`, posicionado à direita dentro do campo, com `padding-right: 36px` no select e `appearance: none`. Nunca a seta nativa do navegador.
+
+### Lupa da busca
+Arquivo: [`icones/icone-busca.svg`](icones/icone-busca.svg)
+
+```svg
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+```
+
+Dentro do campo de busca, à esquerda, cor `#7e95b8`, com `padding-left: 38px` no input. Placeholder: `Buscar cards...`.
+
+### Pessoa (responsável, no topo do card)
+Arquivo: [`icones/icone-responsavel.svg`](icones/icone-responsavel.svg)
+
+```svg
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+```
+
+Antes do nome do responsável, `gap: 4px`, cor `#93a9c9`. No celular, 16×16px.
+
+### Pontinhos de arrastar (card)
+Arquivo: [`icones/icone-arrastar.svg`](icones/icone-arrastar.svg)
+
+```svg
+<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="5" r="1.6"/><circle cx="15" cy="5" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="19" r="1.6"/><circle cx="15" cy="19" r="1.6"/></svg>
+```
+
+À esquerda do avatar com iniciais do card, cor `#5f7699`.
+
+### Fechar (modal) e excluir tarefa
+Arquivo: [`icones/icone-fechar.svg`](icones/icone-fechar.svg)
+
+```svg
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+```
+
+### Check (tarefa concluída e cor de label selecionada)
+Arquivo: [`icones/icone-check.svg`](icones/icone-check.svg)
+
+```svg
+<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+```
+
+Na tarefa: dentro de círculo coral `#ff6b5e` de 18×18px, traço branco. No seletor de cor: dentro do círculo da cor escolhida, cor `#0b1526`.
+
+### Subir/descer etapa (Configurações)
+Seta desenhada de 16×16px para cima (`m6 15 6-6 6 6`) e para baixo (`m6 9 6 6 6-6`), em botão de 28×28px com borda. Nunca os caracteres `↑`/`↓`.
+
+### Checkbox de tarefa
+Checkbox nativo de 17×17px, `accent-color: #ff6b5e`. Nada de switch.
 
 ## O que não fazer
 
-- Não instalar nem importar biblioteca de ícones.
-- Não usar emoji (🔍, ⚙️ com seletor de variação, 📅, 👤 etc.) no lugar dos caracteres acima. Repare: a engrenagem é `⚙` puro, sem o seletor de variação de emoji.
-- Não desenhar avatar com inicial, ícone de calendário, lupa de busca ou qualquer outro ícone que não esteja nesta lista: a busca é só o campo com o placeholder, a data do card é só texto e o responsável é o SVG de pessoa + nome.
-- Não trocar `Mover` e `Detalhes` (botões de texto no card, no celular) por ícones.
+- Não desenhar ícone menor que o tamanho da tabela: ícone de topo com 12–14px está errado, o certo é 18px na tela grande e 22px no celular.
+- Não usar caractere de texto nem emoji como ícone (`⚙`, `⌄`, `⌃`, `✕`, `✓`, `↑`, `↓`, 🔍, 📅, 👤).
+- Não instalar biblioteca de ícones; são estes SVGs inline.
+- Não deixar botão de ícone sem fundo e sem borda: no topo eles são quadrados com fundo `#16233c` e borda `#2a4066`, como nas imagens 01 e 06–10.
